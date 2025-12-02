@@ -1,0 +1,78 @@
+ <!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المملكة العربية السعودية — صفحة تعريفية</title>
+  <style>
+    :root{ --bg:#f6f8fb; --card:#ffffff; --accent:#006633; --muted:#666 }
+    *{box-sizing:border-box}
+    body{font-family:Tahoma, Arial, sans-serif;background:var(--bg);margin:0;color:#0b1a13}
+    .container{max-width:1000px;margin:36px auto;padding:20px}
+    header{background:linear-gradient(90deg,#e8f6ec, #f6fff9);padding:26px;border-radius:16px;display:flex;gap:20px;align-items:center}
+    header h1{margin:0;font-size:28px;color:var(--accent)}
+    .flag{width:120px;height:80px;flex-shrink:0;border-radius:8px;overflow:hidden;border:2px solid #e6efe8;background:white;display:flex;align-items:center;justify-content:center}
+    .flag img{max-width:100%;max-height:100%;display:block}
+    main{display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:20px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(13,21,18,0.06)}
+    .intro h2{margin-top:0;color:#0f2b18}
+    .intro p{line-height:1.6;color:var(--muted)}
+    .map iframe{width:100%;height:320px;border:0;border-radius:10px}
+    .info-list{list-style:none;padding:0;margin:0}
+    .info-list li{padding:8px 0;border-bottom:1px dashed #eef4ee}
+    .info-list li strong{display:inline-block;width:120px}
+    .wiki{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none}
+    footer{text-align:center;margin-top:20px;color:var(--muted);font-size:14px}
+    @media (max-width:880px){main{grid-template-columns:1fr;}
+      .flag{width:96px;height:64px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div style="flex:1">
+        <h1>المملكة العربية السعودية</h1>
+        <div style="margin-top:6px;color:var(--muted)">دولة عربية تقع في شبه الجزيرة العربية وتشتهر بتاريخها وثقافتها ومواقعها المقدسة.</div>
+      </div>
+      <div class="flag" aria-hidden="true">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Flag_of_Saudi_Arabia.svg" alt="علم المملكة العربية السعودية">
+      </div>
+    </header>
+
+    <main>
+      <section class="card intro">
+        <h2>نبذة تعريفية</h2>
+        <p>المملكة العربية السعودية دولة تقع في جنوب غرب آسيا على جزيرة العرب. عاصمتها الرياض، وتعد أكبر دولة في الشرق الأوسط من حيث المساحة. تتميز السعودية بمواقعها الدينية الهامة (المسجد الحرام في مكة، والمسجد النبوي في المدينة)، وبمواردها النفطية الكبيرة التي لعبت دوراً محورياً في الاقتصاد العالمي منذ القرن العشرين.
+        </p>
+
+        <h3 style="margin-bottom:6px">حقائق سريعة</h3>
+        <ul class="info-list">
+          <li><strong>العاصمة:</strong> الرياض</li>
+          <li><strong>اللغة الرسمية:</strong> العربية</li>
+          <li><strong>النظام:</strong> ملكية مطلقة</li>
+          <li><strong>العملة:</strong> ريال سعودي (SAR)</li>
+        </ul>
+
+        <a class="wiki" href="https://ar.wikipedia.org/wiki/المملكة_العربية_السعودية" target="_blank" rel="noopener">اذهب إلى صفحة ويكيبيديا</a>
+      </section>
+
+      <aside class="card">
+        <h3 style="margin-top:0">خريطة المملكة</h3>
+        <div class="map">
+          <!-- خريطة مدمجة من OpenStreetMap تغطي حدود المملكة العربية السعودية -->
+          <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=34.5%2C16.5%2C56.5%2C32.2&amp;layer=mapnik" loading="lazy" title="خريطة المملكة العربية السعودية"></iframe>
+        </div>
+
+        <h4 style="margin-top:14px">صورة العلم</h4>
+        <div style="display:flex;gap:10px;align-items:center;margin-top:8px">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Flag_of_Saudi_Arabia.svg" alt="علم السعودية" style="width:160px;border-radius:8px;border:1px solid #e9f3ea">
+          <div style="font-size:13px;color:var(--muted)">القيمة الرمزية للعلم: الشهادة الإسلامية وسيف للدلالة على العدالة.</div>
+        </div>
+      </aside>
+
+    </main>
+
+    <footer>تم إعداد الصفحة تجريبياً كقالب — يمكنك تعديل النصوص أو الصور حسب الحاجة.</footer>
+  </div>
+</body>
+</html>
